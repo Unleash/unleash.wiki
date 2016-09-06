@@ -5,6 +5,7 @@
 - [ ] New dashboard UI 
 - [ ] New Unleash logo ([#93](https://github.com/finn-no/unleash/issues/93))
 - [ ] Release strategy to make it easy to adopt unleash ([#116](https://github.com/finn-no/unleash/issues/116))
+- [ ] Create bin file ([#150](https://github.com/finn-no/unleash/issues/150))
 
 # [1.0.0-alpha.2](https://registry.npmjs.org/unleash-server/-/unleash-server-1.0.0-alpha.2.tgz)
 - [x] Modularize the code
