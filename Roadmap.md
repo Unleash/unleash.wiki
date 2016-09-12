@@ -1,6 +1,8 @@
 # Next
 - [ ] Authentication per user?
 - [ ] Metrics
+  - [ ] Node client metrics
+  - [ ] Java client metrics
 - [ ] UI: Group / Host-based filter
 
 # 1.0.0 (eta 12.10.2016)
