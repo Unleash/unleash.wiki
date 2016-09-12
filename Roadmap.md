@@ -1,5 +1,6 @@
 # Next
 - [ ] Authentication per user?
+- [ ] Metrics
 
 # 1.0.0 (eta 12.10.2016)
 - [x] Support aggregate strategies ([#102](https://github.com/finn-no/unleash/issues/102))
