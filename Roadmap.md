@@ -1,9 +1,16 @@
 # Next
-- [ ] Authentication per user?
+- [ ] Authentication
+  - [ ] Client authentication via tokens
+  - [ ] Admin UI login
+    - [ ] Okta support
 - [ ] Metrics
+  - [ ] API endpoint to collect metrics
+  - [ ] UI presentation of metrics per feature toggle
   - [ ] Node client metrics
   - [ ] Java client metrics
 - [ ] UI: Group / Host-based filter
+- [ ] Scoped based queries from clients
+
 
 # 1.0.0 (eta 12.10.2016)
 - [x] Support aggregate strategies ([#102](https://github.com/finn-no/unleash/issues/102))
