@@ -10,6 +10,7 @@
   - [ ] Java client metrics
 - [ ] UI: Group / Host-based filter
 - [ ] Scoped based queries from clients
+- [ ] Use websockets to update Admin UI realtime, with notifications on what just changed. 
 
 
 # 1.0.0 (eta 12.10.2016)
