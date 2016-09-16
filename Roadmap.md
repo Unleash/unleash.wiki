@@ -8,6 +8,7 @@
   - [ ] UI presentation of metrics per feature toggle
   - [ ] Node client metrics
   - [ ] Java client metrics
+- [ ] Subscriber details
 - [ ] UI: Group / Host-based filter
 - [ ] Scoped based queries from clients
 - [ ] Use websockets to update Admin UI realtime, with notifications on what just changed. 
