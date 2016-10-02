@@ -14,7 +14,7 @@
 - [ ] Use websockets to update Admin UI realtime, with notifications on what just changed. 
 
 
-# 1.0.0 (eta 12.10.2016)
+# 1.0.0 (eta 17.10.2016)
 - [x] Support aggregate strategies ([#102](https://github.com/finn-no/unleash/issues/102))
    - [x] Java Unleash client ([unleash-client-java/issues/27](https://github.com/finn-no/unleash-client-java/issues/27))
    - [ ] Node.js Unleash client ([unleash-client-node/issues/10](https://github.com/finn-no/unleash-client-node/issues/10))
