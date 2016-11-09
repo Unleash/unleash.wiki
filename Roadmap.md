@@ -3,18 +3,18 @@
   - [ ] Client authentication via tokens
   - [ ] Admin UI login
     - [ ] Okta support
-- [ ] Metrics
-  - [ ] API endpoint to collect metrics
-  - [ ] UI presentation of metrics per feature toggle
-  - [ ] Node client metrics
-  - [ ] Java client metrics
 - [ ] Subscriber details
 - [ ] UI: Group / Host-based filter
 - [ ] Scoped based queries from clients
 - [ ] Use websockets to update Admin UI realtime, with notifications on what just changed. 
 
 
-# 1.0.0 (eta 17.10.2016)
+# 1.0.0 (eta 01.12.2016)
+- [ ] Client metrics
+  - [ ] API endpoint to collect metrics ([#98](https://github.com/Unleash/unleash/issues/98))
+  - [ ] UI presentation of metrics per feature toggle  ([#98](https://github.com/Unleash/unleash/issues/98))
+  - [X] Node client metrics
+  - [ ] Java client metrics ([java-client#3](https://github.com/Unleash/unleash-client-java/issues/3))
 - [x] Support aggregate strategies ([#102](https://github.com/finn-no/unleash/issues/102))
    - [x] Java Unleash client ([unleash-client-java/issues/27](https://github.com/finn-no/unleash-client-java/issues/27))
    - [x] Node.js Unleash client ([unleash-client-node/issues/10](https://github.com/finn-no/unleash-client-node/issues/10))
