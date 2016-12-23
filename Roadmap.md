@@ -9,6 +9,8 @@
 
 
 # 2.0.0 (eta 31.12.2016)
+We have an alpha version ready: https://www.npmjs.com/package/unleash-server
+
 - [x] Client registration details ([#124](https://github.com/Unleash/unleash/issues/124))
 - [x] Client metrics
   - [x] API endpoint to collect metrics ([#124](https://github.com/Unleash/unleash/issues/124))
