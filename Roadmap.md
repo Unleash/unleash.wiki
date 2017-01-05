@@ -26,7 +26,7 @@ We have an alpha version ready: https://www.npmjs.com/package/unleash-server
 - [x] Create bin file ([#150](https://github.com/finn-no/unleash/issues/150))
 - [x] Migrations done by unleash-server internally (no external setup required)
 - [x] Applicatons overview. Which applications have registered themselves, what strategies do they support, and which toggles do they use?
-- [ ] Testing phase (status: in production at FINN)
+- [x] Testing phase (status: in production at FINN)
 
 # [1.0.0-alpha.2](https://registry.npmjs.org/unleash-server/-/unleash-server-1.0.0-alpha.2.tgz)
 - [x] Modularize the code
